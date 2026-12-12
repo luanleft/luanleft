@@ -1,4 +1,7 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=4000&pause=500&color=18DC00&width=435&lines=+Ol%C3%A1!+Eu+sou+o+Luan%2C+seja+bem-vindo.;-+%F0%9F%94%AD+Sou+programador+Front-End;-+%F0%9F%8C%B1+Estudando+JavaScript)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=32&duration=3600&pause=1300&vCenter=true&width=600&height=54&color=95EEC1&lines=Ol%C3%A1%21+Eu+sou+o+Luan%2C+seja+bem-vindo.;Estudo+ADS+na+UNINTER.;Suporte+de+TI+e+desenvolvimento">
+  <img alt="Olá! Eu sou o Luan. Estudo ADS na UNINTER. Suporte de TI e desenvolvimento." src="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=32&duration=3600&pause=1300&vCenter=true&width=600&height=54&color=13715F&lines=Ol%C3%A1%21+Eu+sou+o+Luan%2C+seja+bem-vindo.;Estudo+ADS+na+UNINTER.;Suporte+de+TI+e+desenvolvimento">
+</picture>
 
   ##
 
