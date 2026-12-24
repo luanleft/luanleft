@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=32&duration=3600&pause=1300&vCenter=true&width=600&height=54&color=95EEC1&lines=Ol%C3%A1%21+Eu+sou+o+Luan%2C+seja+bem-vindo.;Estudo+ADS+na+UNINTER.;Suporte+de+TI+e+desenvolvimento">
-  <img alt="Olá! Eu sou o Luan. Estudo ADS na UNINTER. Suporte de TI e desenvolvimento." src="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=32&duration=3600&pause=1300&vCenter=true&width=600&height=54&color=13715F&lines=Ol%C3%A1%21+Eu+sou+o+Luan%2C+seja+bem-vindo.;Estudo+ADS+na+UNINTER.;Suporte+de+TI+e+desenvolvimento">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=32&duration=3600&pause=1300&vCenter=true&width=750&height=54&color=95EEC1&lines=Ol%C3%A1%21+Eu+sou+o+Luan%2C+seja+bem-vindo.;Estudo+ADS+na+UNINTER.;Suporte+de+TI+e+desenvolvimento+em+Java">
+  <img alt="Olá! Eu sou o Luan. Estudo ADS na UNINTER. Suporte de TI e desenvolvimento em Java." src="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=32&duration=3600&pause=1300&vCenter=true&width=750&height=54&color=13715F&lines=Ol%C3%A1%21+Eu+sou+o+Luan%2C+seja+bem-vindo.;Estudo+ADS+na+UNINTER.;Suporte+de+TI+e+desenvolvimento+em+Java">
 </picture>
 
   ##
